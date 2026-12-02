@@ -105,6 +105,7 @@ Bonus: MIT OpenCourseWare offers free online courses. Here are their [courses ta
   - Trajectory optimization
   - Cart-pole dynamics
   - Numerical simulation
+- [Modeloop Examples](https://github.com/lmark-labs/ModeloopExamples/tree/main/models) - Community collection of documented control system models, including cruise control, inverted pendulum, and quarter-car suspension.
 
 ## Tools
 
