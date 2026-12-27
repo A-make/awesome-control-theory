@@ -105,6 +105,7 @@ Bonus: MIT OpenCourseWare offers free online courses. Here are their [courses ta
   - Trajectory optimization
   - Cart-pole dynamics
   - Numerical simulation
+- [Balance the shortest pole](https://github.com/Kursat6155/balance-the-shortest-pole) - Browser game and one-page proof of the shortest pendulum that a PD controller with a given delay can stabilize.
 
 ## Tools
 
