@@ -60,6 +60,7 @@ These authors cover multiple topics in control on their websites and/or YouTube 
   - [Robotics and Autonomous Systems](https://www.mathworks.com/solutions/robotics.html)
   - [YouTube channel](https://www.youtube.com/user/MATLAB)
 - [Control Systems Academy](http://www.controlsystemsacademy.com/) - Includes several interactive simulators.
+- [BotsTest AI Lab](https://ai.botstest.com/) - Free, no-login interactive browser robotics and control simulation workbench (MuJoCo 4.2.0 WASM & Rapier3D) with live PID, PD+FF, LQR, MPC, ADRC, and impedance tuning across 74 robots.
 - [Reflections of a Process Control Practitioner](https://blog.opticontrols.com/site-map)
 - [Studywolf blog: control, RL and neuroscience](https://studywolf.wordpress.com/site-index/)
 
